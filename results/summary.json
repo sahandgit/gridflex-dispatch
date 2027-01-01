@@ -1,0 +1,26 @@
+{
+  "full": {
+    "profit": 2765.093949416667,
+    "binaries": 168.0,
+    "overlap_mwh": 0.0,
+    "seconds": 0.06472991666666668
+  },
+  "selective": {
+    "profit": 2765.093949416667,
+    "binaries": 9.916666666666666,
+    "overlap_mwh": 0.0,
+    "seconds": 0.020317833333333337
+  },
+  "lp": {
+    "profit": 2765.093949416667,
+    "binaries": 0.0,
+    "overlap_mwh": 0.0,
+    "seconds": 0.01581575
+  },
+  "greedy": {
+    "profit": 1481.0169154166663,
+    "binaries": 0.0,
+    "overlap_mwh": 0.0,
+    "seconds": 0.0018084166666666665
+  }
+}
